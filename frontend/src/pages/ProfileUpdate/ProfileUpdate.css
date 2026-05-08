@@ -1,0 +1,143 @@
+/* Main */
+.profile {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1220, #172554);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Container */
+.profile-container {
+  width: 100%;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* ---------------- FORM ---------------- */
+.profile-form {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.profile-form h3 {
+  font-size: 22px;
+  color: #1e293b;
+}
+
+/* Avatar upload */
+.avatar-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.avatar-upload img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #3b82f6;
+}
+
+.avatar-upload p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Inputs */
+.profile-form input,
+.profile-form textarea {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 14px;
+}
+
+.profile-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* Button */
+.profile-form button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-form button:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- LOGO SIDE ---------------- */
+.profile-logo {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-logo img {
+  width: 120px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-logo {
+    padding: 20px;
+  }
+
+  .profile-logo img {
+    width: 90px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .profile-form {
+    padding: 20px;
+  }
+
+  .profile-form h3 {
+    font-size: 18px;
+  }
+
+  .avatar-upload img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .profile-form input,
+  .profile-form textarea {
+    font-size: 13px;
+  }
+
+  .profile-form button {
+    padding: 8px;
+  }
+}

@@ -1,0 +1,134 @@
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #f5f7fb;
+}
+
+/* HEADER */
+.chat-user {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.chat-user img {
+  width: 35px;
+  border-radius: 50%;
+}
+
+.chat-user p {
+  flex: 1;
+  margin-left: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chat-user .dot {
+  width: 8px;
+}
+
+.chat-user .help {
+  width: 20px;
+  cursor: pointer;
+}
+
+/* MESSAGES AREA */
+.chat-msg {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* SENT MESSAGE */
+.s-msg {
+  align-self: flex-end;
+  max-width: 60%;
+}
+
+.s-msg .msg {
+  background: #4f46e5;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 15px 15px 0 15px;
+  font-size: 14px;
+}
+
+/* RECEIVED MESSAGE */
+.r-msg {
+  align-self: flex-start;
+  max-width: 60%;
+}
+
+.r-msg .msg {
+  background: white;
+  color: #333;
+  padding: 10px 14px;
+  border-radius: 15px 15px 15px 0;
+  font-size: 14px;
+  border: 1px solid #eee;
+}
+
+/* MESSAGE INFO */
+.msg-info {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+  font-size: 11px;
+  color: gray;
+}
+
+.msg-info img {
+  width: 20px;
+  border-radius: 50%;
+}
+
+/* INPUT AREA */
+.chat-input {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  background: white;
+  border-top: 1px solid #eee;
+  gap: 10px;
+}
+
+.chat-input input[type="text"] {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+  border-radius: 20px;
+  background: #f1f1f1;
+  font-size: 14px;
+}
+
+/* ICONS */
+.chat-input label img {
+  width: 22px;
+  cursor: pointer;
+}
+
+.send-btn {
+  width: 28px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.send-btn:hover {
+  transform: scale(1.1);
+}
+.chat-img {
+  max-width: 200px;
+  border-radius: 10px;
+  margin-top: 5px;
+}

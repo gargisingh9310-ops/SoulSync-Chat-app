@@ -1,0 +1,161 @@
+/* Main sidebar */
+.rs {
+  height: 100%;
+  background: rgba(2, 6, 23, 0.95);
+  border-left: 1px solid #e2e8f0;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  overflow-y: auto;   /* 🔥 scroll ON */
+  min-height: 0;
+}
+
+/* Scrollbar */
+.rs::-webkit-scrollbar {
+  width: 4px;
+}
+.rs::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+/* ---------------- PROFILE ---------------- */
+.rs-profile {
+  text-align: center;
+}
+
+.rs-profile img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.rs-profile h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fbfcfc;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+.rs-profile p {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #98a9c1;
+}
+
+/* Divider */
+.rs hr {
+  border: none;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* ---------------- MEDIA ---------------- */
+.rs-media p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #b0b2b5;
+  margin-bottom: 10px;
+}
+
+/* Grid */
+.rs-media div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+/* Images */
+.rs-media img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rs-media img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- BUTTON ---------------- */
+.rs button {
+  margin-top: auto; /* 🔥 bottom push */
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+
+  background: #3b82f6;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rs button:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .rs {
+    padding: 15px;
+  }
+
+  .rs-profile img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .rs-profile h3 {
+    font-size: 16px;
+  }
+
+  .rs-media img {
+    height: 70px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .rs {
+    padding: 10px;
+  }
+
+  .rs-profile img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .rs-profile h3 {
+    font-size: 14px;
+  }
+
+  .rs-profile p {
+    font-size: 11px;
+  }
+
+  .rs-media div {
+    grid-template-columns: repeat(2, 1fr); /* 🔥 better for small screen */
+  }
+
+  .rs-media img {
+    height: 65px;
+  }
+}
